@@ -555,3 +555,10 @@ section { padding: clamp(80px, 11vw, 150px) var(--gutter); }
 .legal-date { font-size: 14px !important; opacity: .7; }
 .legal-back { margin-top: 56px; }
 .legal .link-arrow::after { content: ''; }
+
+/* Modulo subito dopo l'hero: fondo crema per staccarlo dalla sezione "idea" */
+.join {
+  background: var(--cream);
+  background-image: var(--noise);
+  border-bottom: 1px solid rgba(31,59,34,.15);
+}

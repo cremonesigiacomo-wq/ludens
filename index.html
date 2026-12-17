@@ -12,7 +12,7 @@
   <link rel="canonical" href="https://www.ludens-experience.com/">
   <meta name="theme-color" content="#1f3b22">
   <link rel="preload" href="assets/fonts/Coconat-Regular.otf" as="font" type="font/otf" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/style.css?v=3">
 </head>
 <body>
 
@@ -44,6 +44,45 @@
         <figure class="card card-back-l"><img src="assets/carte/quercia.webp" alt=""><figcaption>Radici</figcaption></figure>
         <figure class="card card-back-r"><img src="assets/carte/ruzzola-lancio.webp" alt=""><figcaption>Il lancio</figcaption></figure>
         <figure class="card card-front"><img src="assets/carte/falco.webp" alt=""><figcaption>Ludens</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- LEAD -->
+    <section class="join" id="unisciti">
+      <div class="join-inner">
+        <div class="join-text">
+          <p class="eyebrow">La prima esperienza sta prendendo forma</p>
+          <h2>Entra nel branco prima che parta</h2>
+          <p>Non abbiamo ancora date né itinerari: li stiamo costruendo adesso. Lasciaci la tua email e sarai tra i primi a sapere dove andremo, con la possibilità di aiutarci a dare forma alla prima esperienza.</p>
+          <p class="join-small">Niente spam, poche mail e solo quando c'è qualcosa da raccontare.</p>
+          <a class="insta" href="https://www.instagram.com/ludens.experience/" target="_blank" rel="noopener">@ludens.experience</a>
+        </div>
+
+        <form class="join-form" id="join-form" novalidate>
+          <label class="field">
+            <span>Nome</span>
+            <input type="text" name="nome" autocomplete="given-name" required>
+          </label>
+          <label class="field">
+            <span>Email</span>
+            <input type="email" name="email" autocomplete="email" required>
+          </label>
+          <fieldset class="field">
+            <legend>Cosa ti chiama di più?</legend>
+            <div class="chips">
+              <label><input type="radio" name="interesse" value="natura"><span>La natura</span></label>
+              <label><input type="radio" name="interesse" value="gioco"><span>Il gioco</span></label>
+              <label><input type="radio" name="interesse" value="entrambi" checked><span>Entrambi</span></label>
+            </div>
+          </fieldset>
+          <label class="consent">
+            <input type="checkbox" name="consenso" required>
+            <span>Acconsento a ricevere comunicazioni da Ludens e al trattamento dei dati secondo la <a href="privacy.html" target="_blank">privacy policy</a>.</span>
+          </label>
+          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button type="submit" class="btn btn-full">Tienimi aggiornato</button>
+          <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+        </form>
       </div>
     </section>
 
@@ -156,44 +195,6 @@
       </div>
     </section>
 
-    <!-- LEAD -->
-    <section class="join paper" id="unisciti">
-      <div class="join-inner">
-        <div class="join-text">
-          <p class="eyebrow">La prima esperienza sta prendendo forma</p>
-          <h2>Entra nel branco prima che parta</h2>
-          <p>Non abbiamo ancora date né itinerari: li stiamo costruendo adesso. Lasciaci la tua email e sarai tra i primi a sapere dove andremo, con la possibilità di aiutarci a dare forma alla prima esperienza.</p>
-          <p class="join-small">Niente spam, poche mail e solo quando c'è qualcosa da raccontare.</p>
-          <a class="insta" href="https://www.instagram.com/ludens.experience/" target="_blank" rel="noopener">@ludens.experience</a>
-        </div>
-
-        <form class="join-form" id="join-form" novalidate>
-          <label class="field">
-            <span>Nome</span>
-            <input type="text" name="nome" autocomplete="given-name" required>
-          </label>
-          <label class="field">
-            <span>Email</span>
-            <input type="email" name="email" autocomplete="email" required>
-          </label>
-          <fieldset class="field">
-            <legend>Cosa ti chiama di più?</legend>
-            <div class="chips">
-              <label><input type="radio" name="interesse" value="natura"><span>La natura</span></label>
-              <label><input type="radio" name="interesse" value="gioco"><span>Il gioco</span></label>
-              <label><input type="radio" name="interesse" value="entrambi" checked><span>Entrambi</span></label>
-            </div>
-          </fieldset>
-          <label class="consent">
-            <input type="checkbox" name="consenso" required>
-            <span>Acconsento a ricevere comunicazioni da Ludens e al trattamento dei dati secondo la <a href="privacy.html" target="_blank">privacy policy</a>.</span>
-          </label>
-          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <button type="submit" class="btn btn-full">Tienimi aggiornato</button>
-          <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
-        </form>
-      </div>
-    </section>
 
   </main>
 
@@ -204,6 +205,6 @@
     <p class="footer-small">© 2026 Ludens · <a href="privacy.html">Privacy</a></p>
   </footer>
 
-  <script src="js/main.js?v=2"></script>
+  <script src="js/main.js?v=3"></script>
 </body>
 </html>
